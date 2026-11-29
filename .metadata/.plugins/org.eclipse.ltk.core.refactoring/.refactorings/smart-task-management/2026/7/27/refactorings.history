@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.smarttask.controller.ProfileControlle.java&apos; to &apos;ProfileController.java&apos;&#x0D;&#x0A;- Original project: &apos;smart-task-management&apos;&#x0D;&#x0A;- Original element: &apos;com.smarttask.controller.ProfileControlle.java&apos;&#x0D;&#x0A;- Renamed element: &apos;com.smarttask.controller.ProfileController.java&apos;" description="Rename compilation unit &apos;ProfileControlle.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.smarttask.controller{ProfileControlle.java" name="ProfileController.java" references="false" stamp="1782904301073" version="1.0"/>
+</session>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.tap.rest.BookRestController.java&apos; to &apos;ProductRestController.java&apos;&#x0D;&#x0A;- Original project: &apos;16-Rest-Produces&apos;&#x0D;&#x0A;- Original element: &apos;com.tap.rest.BookRestController.java&apos;&#x0D;&#x0A;- Renamed element: &apos;com.tap.rest.ProductRestController.java&apos;" description="Rename compilation unit &apos;BookRestController.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.tap.rest{BookRestController.java" name="ProductRestController.java" references="false" stamp="1780228478029" version="1.0"/>
+</session>

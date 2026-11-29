@@ -1,0 +1,37 @@
+import java.util.* ;
+	 
+class Practice{
+			
+	public static String decimalToBinary(int n) {
+		String b = "";
+		while(n>=1) {
+			int x = n%2;
+			b=x+b;
+			n=n/2;
+		}
+		return b;
+	}
+	
+	public static int binaryToDecimal(String b) {
+		int res = 0 ;
+		int powerOf2 = 1;
+		
+		for(int i=b.length()-1; i>=0; i--) {
+			if(b.charAt(i)=='1') {
+				res=res+powerOf2;
+			}
+			powerOf2=powerOf2*2;
+		}
+		return res;
+	}
+	public static void main(String[] args) {
+				Scanner scan = new Scanner(System.in);
+				System.out.println("enter the number");
+				int n = scan.nextInt();
+				String b =decimalToBinary(n);
+				System.out.println(b);
+				int res =binaryToDecimal(b);
+				System.out.println(res );
+			}		
+		}
+

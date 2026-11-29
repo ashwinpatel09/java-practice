@@ -1,0 +1,12 @@
+package com.ashwin.beans;
+
+public class Engine {
+           
+	   public Engine() {
+		   System.out.println("constructor engine started");	   
+	   }
+	   
+	   void start() {
+		   System.out.println("start method is executed");
+	   }
+}

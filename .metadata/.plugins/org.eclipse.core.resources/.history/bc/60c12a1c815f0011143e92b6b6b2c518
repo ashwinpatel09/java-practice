@@ -1,0 +1,14 @@
+import java.util.* ;
+	 
+class Practice{
+			
+	
+	public static void main(String[] args) {
+				Scanner scan = new Scanner(System.in);
+				int n = 36;
+				int i = 5;
+				int mask = 1<<i;
+				System.out.println(n | mask);
+				}		
+		}
+

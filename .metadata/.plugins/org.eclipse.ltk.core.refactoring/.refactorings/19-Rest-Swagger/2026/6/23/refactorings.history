@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.tap.__Rest_Swagger&apos; to &apos;com.tap&apos;&#x0D;&#x0A;- Original project: &apos;19-Rest-Swagger&apos;&#x0D;&#x0A;- Original element: &apos;19-Rest-Swagger/src/main/java/com.tap.__Rest_Swagger&apos;&#x0D;&#x0A;- Renamed element: &apos;19-Rest-Swagger/src/main/java/com.tap&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.tap.__Rest_Swagger&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.tap.__Rest_Swagger" name="com.tap" qualified="false" references="true" stamp="1780408419119" textual="false" version="1.0"/>
+</session>
